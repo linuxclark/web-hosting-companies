@@ -1052,3 +1052,4 @@ OVH is a French cloud computing company that offers VPS, dedicated servers and o
 * http://zooku.ro AS5588 GTSCE
 * http://zubairitexpert.com AS26496 AS-26496-GO-DADDY-COM-LLC
 * http://zugernet.ch AS28859 ZUGERNET-AS
+* https://www.intelicscloud.com Top Cloud Computing Provider in India | Intelics Cloud
